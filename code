@@ -1,0 +1,51 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+class Student
+{
+private:
+    int rollNo;
+    string name;
+
+public:
+    // Constructor
+    Student(int r, const string& n)
+    {
+        rollNo = r;
+        name = n;
+        cout << "Student object has been created" << endl;
+    }
+
+    // Encapsulated getter methods
+    int getRollNo() const
+    {
+        return rollNo;
+    }
+
+    string getName() const
+    {
+        return name;
+    }
+
+    // Member function
+    void display() const
+    {
+        cout << "Roll Number: " << rollNo << endl;
+        cout << "Name: " << name << endl;
+    }
+
+    // Destructor
+    ~Student()
+    {
+        cout << "Student object destroyed" << endl;
+    }
+};
+
+int main()
+{
+    Student s1(101, "Arun");
+    s1.display();
+
+    return 0;
+}
